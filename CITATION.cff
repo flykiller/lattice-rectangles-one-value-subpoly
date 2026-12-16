@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this Lean formalization when using its proofs."
+title: "Counting Lattice Rectangles in n^(o(1)) Bit Operations"
+type: software
+authors:
+  - family-names: Babichev
+    given-names: Dmitry
+  - family-names: Shpakova
+    given-names: Tatiana
+version: "1.0.0"
+keywords:
+  - Lean
+  - lattice rectangles
+  - exact counting
+  - tensor contraction

@@ -1,0 +1,57 @@
+name = "SingleRectangle"
+version = "1.0.0"
+defaultTargets = ["OneValue"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+srcDir = "lean"
+# The 191 sources use traditional Lean import headers.
+allowNonModules = true
+name = "OneValue"
+roots = [
+  "FieldImports", "Pluck", "Jet", "Scalar", "Triangle",
+  "Reflection", "Fock", "Transitions", "Link", "Mixer",
+  "Sew", "Normal", "KernelJet", "PolyMix", "FaceTwin",
+  "Reversal", "Coordinate", "Infinity", "Labels", "WindowSize",
+  "Dressing", "UnitValue", "Pieces", "TwoCuts", "Ports",
+  "SwapKernel", "Boxes", "Spread", "Axis", "GridStep",
+  "Consecutive", "Corners", "Reduction", "Exponent", "Packets",
+  "CompactCount", "Carry", "DigitTest", "PathCount", "TransferCount",
+  "RowDecoding", "Network", "Regroup", "RowDigits", "Boundaries",
+  "StateSum", "FixedRows", "FixedCols", "RawBoard", "LastColumn",
+  "FoldVertex", "BitGraph", "GridRectangles", "CompleteGraph", "Capacity",
+  "PortPadding", "Slices", "Position", "Sides", "Lane",
+  "LaneRead", "ChildBits", "Widths", "UnionBits", "CutJoin",
+  "Matrices", "Blocks", "Circuit", "MatrixMerge", "MergeTree",
+  "Wiring", "Slots", "Transfer", "Batch", "Library",
+  "BinaryGrid", "FastPowers", "FastInterval", "FastMobius", "FastStrip",
+  "FastMarks", "FastSieve", "FastFour", "FastTies", "FastTiles",
+  "FastMoments", "FastTurn", "FastStair", "FastFloor", "FastStack",
+  "FastFull", "FastBoundary", "FastBounds", "FastRaw", "FastRegion",
+  "FastOrder", "FastScale", "FastInversion", "FastStream", "FastQuotient",
+  "FastLabels", "FastBijection", "FastPosition", "FastExact", "BinarySelector",
+  "CubeMean", "FiberMean", "FiberBessel", "FiberChoice", "FiberLines",
+  "BinaryReserve", "BinaryCondition", "BinaryWidth", "AxisDP", "BinaryOrder",
+  "CubeEdges", "CubeEnergy", "Examples", "SquareCost", "SquarePlan",
+  "BinaryFibre", "BinaryIndices", "BinaryMerge", "BinaryProducts", "BinaryTree",
+  "BinaryMetric", "BinaryRounding", "BinaryCopies", "BinaryGrowth", "BinarySmall",
+  "BinaryPairs", "BinaryRoot", "BinaryCoordinates", "BinaryPorts", "BinaryDirect",
+  "BinaryCauchy", "BinaryPartition", "BinaryLoss", "BinaryRanks", "BinaryStep",
+  "BinaryPath", "BinaryLoad", "BinaryBudget", "BinaryProper", "BinarySlotMap",
+  "BinaryCatalogue", "BinaryFits", "BinaryPlan", "BinaryLibrary", "BinarySearch",
+  "BinaryCubeLoad", "BinarySlack", "BinaryLeading", "BinaryRun", "BinaryQueries",
+  "BinaryLeaves", "BinaryIncidence", "BinaryGroups", "BinaryLocal", "BinaryPages",
+  "BinaryOuter", "BinaryTouched", "BinaryInside", "BinaryWork", "BinaryCharges",
+  "BinaryBilling", "BinaryTotal", "BinaryRatios", "BinaryLogs", "BinaryAsymptotic",
+  "BinaryConclusion", "BinaryHardy", "BinaryUnary", "BinaryFields", "BinaryReader",
+  "BinaryBlockCode", "BinaryBlockExistence", "BinarySupply", "BinaryTransferCode", "BinaryIntegral",
+  "BinaryMotif", "BinaryTransferExistence", "BinaryDecoders", "OneValue", "BinaryTariff",
+  "BinaryProbes", "BinaryTestCounts", "BinaryEntries", "BinaryRunCost", "BinaryCodeSize",
+  "BitWork",
+]
+moreLeanArgs = ["-s", "65536"]
+leanOptions = { warningAsError = true }
